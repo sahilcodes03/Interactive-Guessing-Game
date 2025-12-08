@@ -18,11 +18,18 @@ let UserNum =prompt("Guess a number between 0 to 10");
 // });
 
 // document.body.appendChild(myLink);
-
+let colors = ["red", "green", "blue", "yellow", "pink", "purple"];
 
 while (UserNum != gameNum) {
     UserNum =prompt("You entered a WRONG NUMBER ! Guess again..😢🫣");
 }
-console.log("CONGRATS! You guessed the RIGHT NUMBER!👌🙌🎉🎊");
+let winText = document.createElement("h1");
+winText.textContent = "CONGRATS..! YOU GUESSED IT RIGHT 🥳🎉";
+document.body.appendChild(winText);
+for (let i = 0; i < colors.length; i++) {
+    setInterval(function() {
+        document.body.style.backgroundColor = colors[i];
+    },1000);
+}
 
 
