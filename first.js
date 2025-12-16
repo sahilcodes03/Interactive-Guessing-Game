@@ -11,13 +11,25 @@ while (UserNum != gameNum) {
 // When the user guesses correctly
 let winText = document.createElement("h1");
 winText.textContent = "CONGRATS..! YOU GUESSED IT RIGHT 🥳🎉";
-let winText = document.createElement("h1");
-winText.textContent = "CONGRATS..! YOU GUESSED IT RIGHT 🥳🎉";
+
+// center text
+winText.style.position = "absolute";
+winText.style.top = "50%";
+winText.style.left = "50%";
+winText.style.transform = "translate(-50%, -50%)";
+winText.style.textAlign = "center";
+winText.style.fontSize = "3rem";
+winText.style.color = "black";
+
 document.body.appendChild(winText);
-for (let i = 0; i < colors.length; i++) {
-    setInterval(function() {
-        document.body.style.backgroundColor = colors[i];
-    },1000);
-}
+
+// background color change
+let i = 0;
+setInterval(() => {
+    document.body.style.backgroundColor = colors[i];
+    i = (i + 1) % colors.length;
+}, 1000);
+
+
 
 
