@@ -1,28 +1,16 @@
 let gameNum =3;
 let UserNum =prompt("Guess a number between 0 to 10");
 
-// let text1 = document.createElement("p");
-// text1.innerHTML = "Hello...Sahil..!";
-// document.body.appendChild(text1);
-
-// let myHead = document.createElement("h1");
-// myHead.textContent = "Hello world";
-// document.body.appendChild(myHead);
-
-// let myLink = document.createElement("a");
-// myLink.href = "https://www.google.com/images/?%dogs";
-// myLink.innerHTML = "open URL";
-// myLink.addEventListener("click", function(event) {
-//     event.preventDefault();
-//     open("https://www.google.com/images/?%dogs", "_blank");
-// });
-
-// document.body.appendChild(myLink);
+// Array of colors to change background
 let colors = ["red", "green", "blue", "yellow", "pink", "purple"];
 
+// Loop until the user guesses the correct number
 while (UserNum != gameNum) {
     UserNum =prompt("You entered a WRONG NUMBER ! Guess again..😢🫣");
 }
+// When the user guesses correctly
+let winText = document.createElement("h1");
+winText.textContent = "CONGRATS..! YOU GUESSED IT RIGHT 🥳🎉";
 let winText = document.createElement("h1");
 winText.textContent = "CONGRATS..! YOU GUESSED IT RIGHT 🥳🎉";
 document.body.appendChild(winText);
